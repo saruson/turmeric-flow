@@ -1,0 +1,13 @@
+{
+  "name": "turmericflow",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "npm --prefix apps/farm-management-platform run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build:frontend": "npm --prefix apps/farm-management-platform run build",
+    "typecheck": "npm --prefix apps/farm-management-platform run typecheck",
+    "db:init": "npm --prefix backend run db:init",
+    "android:sync": "npm --prefix apps/farm-management-platform run android:sync",
+    "android:apk": "npm --prefix apps/farm-management-platform run android:apk"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "tables": [
+    {
+      "id": "thvtX39EmR3",
+      "sdkName": "sharedRecords",
+      "name": "Shared Records",
+      "primaryFieldId": "fwr8D8oEiuK",
+      "fields": [
+        {
+          "id": "fwr8D8oEiuK",
+          "sdkName": "recordKey",
+          "definition": {
+            "name": "Record Key",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fkeRdV2nwiZ",
+          "sdkName": "kind",
+          "definition": {
+            "name": "Kind",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "pAK9",
+                  "label": "crop",
+                  "color": "purple"
+                },
+                {
+                  "value": "5UQn",
+                  "label": "lot",
+                  "color": "orange"
+                },
+                {
+                  "value": "fjos",
+                  "label": "bid",
+                  "color": "blue"
+                },
+                {
+                  "value": "qQDH",
+                  "label": "shipment",
+                  "color": "gray"
+                },
+                {
+                  "value": "jvAX",
+                  "label": "job",
+                  "color": "red"
+                },
+                {
+                  "value": "mtaq",
+                  "label": "advisory",
+                  "color": "yellow"
+                },
+                {
+                  "value": "7hum",
+                  "label": "person",
+                  "color": "green"
+                },
+                {
+                  "value": "bL3A",
+                  "label": "price",
+                  "color": "teal"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fvbfrxaPJKv",
+          "sdkName": "data",
+          "definition": {
+            "name": "Data",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f5KVqc6ytJn",
+          "sdkName": "updatedAt",
+          "definition": {
+            "name": "Updated At",
+            "type": "updated_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tuN3YxMAbRo",
+      "sdkName": "sourceExport",
+      "name": "Source Export",
+      "primaryFieldId": "fvwMbBSGPUG",
+      "fields": [
+        {
+          "id": "fvwMbBSGPUG",
+          "sdkName": "name",
+          "definition": {
+            "name": "Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fbJbKfQcv96",
+          "sdkName": "zip",
+          "definition": {
+            "name": "Zip",
+            "type": "attachments",
+            "template": {}
+          }
+        }
+      ]
+    }
+  ]
+}
